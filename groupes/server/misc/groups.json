@@ -1,0 +1,1 @@
+[{"_id":{"$oid":"67f466329b053dc3d7497a2c"},"student":{"$oid":"67f43329565c2ade030d763a"},"numberGroup":1,"__v":0},{"_id":{"$oid":"67f46e5f144cf1290907394f"},"student":{"$oid":"67f43333565c2ade030d763d"},"numberGroup":4,"__v":0},{"_id":{"$oid":"67f46e61144cf12909073954"},"student":{"$oid":"67f43347565c2ade030d7640"},"numberGroup":3,"__v":0}]

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Vote Admin</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <link rel="stylesheet" href="/style/style.css">
+</head>
+<body>
+    <h1>Page Administrateur</h1>
+    
+    <div>
+        <div id="vote-container">
+            <input type="text" id="vote-question" placeholder="texte du vote">
+            <span>Nombre</span>
+            <p>de votants : <span id="total-voters">0</span> (connectés : <span id="connected-voters">0</span>) - Votes reçus : <span id="vote-received-count">0</span></p>
+            <button id="start-vote">Démarrer le vote</button>
+        </div>
+
+        <div id="vote-results">
+            <p>Résultats</p>
+            <h3 id="vote-title" style="text-align: center;"></h3>
+            <canvas id="myChart" width="800" height="400"></canvas>
+        </div>
+
+        <div id="new-voter-container">
+            <p id="new-voter-message">Il y a actuellement 0 connectés.</p>
+        </div>
+
+    </div>
+
+    <div id="admin-error">
+        <p>Connexion réfusée, il a déjà un administrateur</p>
+    </div>
+    <p><a href="/">retour à l'accueil</a></p>
+
+</body>
+</html>

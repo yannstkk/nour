@@ -1,0 +1,14 @@
+{
+  "name": "jsfs-jsfs_elkadaoui_nour-el_hoda",
+  "version": "1.0.0",
+  "description": "",
+  "main": "trivialserver/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node trivialserver/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+
+  "author": "Nour-EL Hoda El kadaoui",
+  "license": "ISC"
+}

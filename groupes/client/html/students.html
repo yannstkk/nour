@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>students</title>
+    <link rel="stylesheet" href="../style/student.css">
+</head>
+
+<body>
+    <h1>Bienvenue sur la page des étudiants</h1>
+
+    <div id="content">Aucune action pour le moment.</div>
+
+    <div id="form-container">
+        Name :
+        <input type="text" id="name" placeholder="Nom">
+        Firstname :
+        <input type="text" id="firstNames" placeholder="Prénom1, Prénom2,...">
+        Student number :
+        <input type="text" id="studentNumber" placeholder="Numéro">
+        <button id="ajouter-btn">Ajouter</button>
+        <button id="maj">Mise à jour</button>
+        <button id="vider">Vider</button>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Prénom</th>
+                <th>Numéro</th>
+                <th></th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+    </table>
+    <a href="./" class="button">Retour à l'accueil</a>
+</body>
+</html>

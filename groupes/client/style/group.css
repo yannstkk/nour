@@ -1,0 +1,321 @@
+/*body {
+    background-image: url('../images/image.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    font-size: 3em; 
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 
+        0 2px 4px rgba(0, 0, 0, 0.4),  
+        0 0 10px rgba(255, 255, 255, 0.7),
+        0 0 20px rgba(255, 255, 255, 0.5); 
+    text-align: center;
+    margin-bottom: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+    color : #de2cee;
+}
+
+.add-group {
+    background-color: #145c26;     
+    color: white;                  
+    border: none;
+    border-radius: 50%;            
+    width: 32px;                   
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 2px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .add-group:hover {
+    background-color: #c9ac5f;     
+  }
+  
+
+.delete-button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#content {
+    margin: 10px auto;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #f3f3f3;
+    width: fit-content;
+    max-width: 90%;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+    border-radius: 5px;
+}
+
+.button {
+    padding: 15px 30px;
+    font-size: 16px;
+    border: none;
+    background-color: #f8a5ce;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-decoration: none;
+}
+
+table {
+    margin: 0 auto 40px;
+    border-collapse: collapse;
+    width: 80%;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #f8a5ce;
+    color: white;
+}
+
+
+.page-wrapper {
+    display: flex;
+    align-items: flex-start;
+}
+
+.sidebar {
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    background-color: #f2f2f2;
+    padding: 10px;
+    width: 90px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    height: fit-content;
+}
+
+
+.sidebar button {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 6px;
+    background-color: #f8a5ce;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.sidebar button:hover {
+    background-color: #f8a5ce;
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+}
+
+.assign-button {
+    padding: 4px 8px;
+    font-size: 12px;
+    margin: 2px;
+    border: none;
+    border-radius: 4px;
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+}
+
+.assign-button:hover {
+    background-color: #218838;
+}
+
+*/
+
+/* -------- BASE -------- */
+body {
+    background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+    font-family: 'Segoe UI', 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    text-align: center;
+}
+
+/* -------- TITRES -------- */
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin: 40px 0 20px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #8e44ad;
+    margin-bottom: 20px;
+}
+
+/* -------- CONTENU -------- */
+#content {
+    margin: 20px auto;
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 12px;
+    max-width: 90%;
+    backdrop-filter: blur(10px);
+    font-size: 14px;
+}
+
+/* -------- TABLE -------- */
+table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+th {
+    background-color: #f48fb1;
+    color: white;
+    padding: 14px;
+    font-size: 1rem;
+}
+
+td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+/* -------- WRAPPER -------- */
+.page-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+/* -------- SIDEBAR -------- */
+.sidebar {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 30px;
+    height: fit-content;
+}
+
+.sidebar button {
+    width: 100%;
+    margin-bottom: 10px;
+    background: #ba68c8;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: 500;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.sidebar button:hover {
+    background: #ab47bc;
+}
+
+/* -------- MAIN -------- */
+.main-content {
+    flex: 1;
+    padding: 20px 0;
+}
+
+/* -------- BOUTONS GROUPE -------- */
+.assign-button,
+.add-group {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #6a1b9a;
+    color: white;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 2px;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.assign-button:hover,
+.add-group:hover {
+    background: #8e24aa;
+    transform: scale(1.1);
+}
+
+/* -------- BOUTON SUPPR -------- */
+.delete-button {
+    background-color: #e57373;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.delete-button:hover {
+    background-color: #d32f2f;
+}
+
+/* -------- BOUTON RETOUR -------- */
+.button {
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    background-color: #f06292;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.3s ease;
+    margin-top: 30px;
+    display: inline-block;
+}
+
+.button:hover {
+    background-color: #ec407a;
+}

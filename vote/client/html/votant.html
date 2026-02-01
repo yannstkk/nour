@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Vote Utilisateur</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <link rel="stylesheet" href="/style/style.css">    
+</head>
+<body>
+    <h1>Page Votant</h1>
+
+    <div id="vote-container">
+        <p>Voter pour</p>
+
+        <div id="vote-buttons" style="display: none">
+            <button class="vote-button" data-vote="pour">Pour</button>
+            <button class="vote-button" data-vote="contre">Contre</button>
+            <button class="vote-button" data-vote="nppv">NPPV</button>
+            <button class="vote-button" data-vote="abstention">Abstension</button>
+            <canvas id="myChart" width="800" height="400"></canvas>
+        </div>
+
+        <div id="vote-status-container">
+            <p id="vote-status">Aucun vote ouvert.</p>
+        </div>
+
+    </div>
+    <div id="vote-results" style="display: none">
+        <h3 id="vote-title" style="text-align: center;"></h3>
+        <canvas id="myChart" width="800" height="400"></canvas>
+    </div>
+
+    <p><a href="/">retour à l'accueil</a></p>
+
+</body>
+</html>
